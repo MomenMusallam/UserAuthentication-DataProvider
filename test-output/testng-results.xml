@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-08T00:53:59 EEST" name="Default suite" finished-at="2026-05-08T00:54:00 EEST" duration-ms="130">
+    <groups>
+    </groups>
+    <test started-at="2026-05-08T00:53:59 EEST" name="Default test" finished-at="2026-05-08T00:54:00 EEST" duration-ms="130">
+      <class name="UserAuthentication.UserAuthenticationTest">
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:53:59 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:53:59 EEST" duration-ms="17" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongpass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wronguser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wronguser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongpass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+        <test-method signature="testAuthentication(java.lang.String,java.lang.String,boolean)[pri:0, instance:UserAuthentication.UserAuthenticationTest@6adbc9d]" started-at="2026-05-08T00:54:00 EEST" name="testAuthentication" data-provider="loginData" finished-at="2026-05-08T00:54:00 EEST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAuthentication -->
+      </class> <!-- UserAuthentication.UserAuthenticationTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
